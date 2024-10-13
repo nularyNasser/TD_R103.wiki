@@ -1,9 +1,9 @@
 =Mise à jour depuis la version 1.8=
 
 ==Version 1.8 (La généreuse mise à jour)==
-La 1.8 a été très gourmande en termes de nouveauté, comme l'ajout de nouveau bloc, gameplay, créature, etc. Nous retiendrons que c'est dans cette mise à jour que les temples sous-marins ont été ajoutés, suivi, des éponges et du grand gardien (qui se trouve dans les [[temples sous marin | https://minecraft.fandom.com/fr/wiki/Monument_sous-marin]]).
+La version 1.8 a été très gourmande en termes de nouveauté, comme l'ajout de nouveaux blocs, gameplay, créatures, etc. Nous retiendrons que c'est dans cette mise à jour que les temples sous-marins ont été ajoutés, suivi, des éponges et du grand gardien (qui se trouve dans les [[temples sous marin | https://minecraft.fandom.com/fr/wiki/Monument_sous-marin]]).
 
-D'autre créature comme les [[endermite | https://minecraft.fandom.com/fr/wiki/Endermite]] qui sont de petite créature rem pente violette ont été ajoutés, elles apparaissent lors des téléportations des endermans.
+D'autre créature comme les [[endermites | https://minecraft.fandom.com/fr/wiki/Endermite]] qui sont de petites créatures rempente violette ont été ajoutés, elles apparaissent lors des téléportations des endermans.
 
 ==Version 1.9 (Mise à jour des combats)==
 
@@ -11,7 +11,7 @@ La mise à jour 1.9 est une mise à jour majeure de Minecraft sortie le 29 févr
 
 Elle a ramené une restructuration de [[l'End | https://minecraft.fandom.com/fr/wiki/L'End]] et de la révisioin de combat avec la possibilité d'utiliser sa seconde main, l'arrivée de nouveaux objets tel que le bouclier et de nouvelles potions.
 
-Concernant la génération du monde plusieurs structures ont été ajoutées, comme les igloos, les [[arbres de chorus | https://minecraft.fandom.com/fr/wiki/Plante_de_chorus]] qui se trouvent que dans l'End, les villes de l'End qui se génère sur des îles secondaires de l'Ender et les [[navires de l'End | https://minecraft.fandom.com/fr/wiki/Cité_de_l'End#Navire_de_l'End]] qui sont des structures fixes apparaissant parfois en l'air à côté d'une ville de l'End.
+Concernant la génération du monde plusieurs structures ont été ajoutées, comme les igloos, les [[arbres de chorus | https://minecraft.fandom.com/fr/wiki/Plante_de_chorus]] qui se trouvent que dans l'End, les villes de l'End qui se génèrent sur des îles secondaires de l'Ender et les [[navires de l'End | https://minecraft.fandom.com/fr/wiki/Cité_de_l'End#Navire_de_l'End]] qui sont des structures fixes apparaissant parfois en l'air à côté d'une ville de l'End.
 
 Au niveau du '''combat''' plusieurs nouveautés ont été ajoutés.
 
@@ -19,11 +19,11 @@ Au niveau du '''combat''' plusieurs nouveautés ont été ajoutés.
 * Nouvelle attaque '''"défensive"''' à l'épee
 ** Lorsqu'un joueur est accroupi ou ne se déplace pas : les créatures hostiles alentours sont repoussées par un effet de recule.
 * Nouvelle attaque offensive à la hache
-** Frapper avec une hache un joueur utilisant un bouclier a des chances de bloquer temporairement l'utilisation de son bouclier.
+** Frapper avec un joueur avec une hache pendant qu'il utilise un bouclier a des chances de bloquer temporairement l'utilisation de son bouclier.
 
 ==Version 1.10==
 
-Dans cette mise à jour, on y trouve l'ajout de nouveau blocs, comme le "'''[[Bloc de magma | https://minecraft.fandom.com/fr/wiki/Bloc_de_magma]]'''" qui se trouve dans [[le Nether | https://minecraft.fandom.com/fr/wiki/Le_Nether]] ou bien en le fabricant via l'inventaire ou [[l'établi | https://minecraft.fandom.com/fr/wiki/Établi]] grâce à de la [[crème de magma | https://minecraft.fandom.com/fr/wiki/Crème_de_magma]] qui peut se récolter en tuant des [[cubes de magma | https://minecraft.fandom.com/fr/wiki/Cube_de_magma]].
+Dans cette mise à jour, on y trouve l'ajout de nouveaux blocs, comme le "'''[[Bloc de magma | https://minecraft.fandom.com/fr/wiki/Bloc_de_magma]]'''" qui se trouve dans [[le Nether | https://minecraft.fandom.com/fr/wiki/Le_Nether]] ou bien en le fabricant via l'inventaire ou [[l'établi | https://minecraft.fandom.com/fr/wiki/Établi]] grâce à de la [[crème de magma | https://minecraft.fandom.com/fr/wiki/Crème_de_magma]] qui peut se récolter en tuant des [[cubes de magma | https://minecraft.fandom.com/fr/wiki/Cube_de_magma]].
 
 Les [[ours blanc | https://minecraft.fandom.com/fr/wiki/Ours_blanc]] fond aussi leur apparition dans les [[biomes | https://minecraft.fandom.com/fr/wiki/Biome]] enneigés. Les [[vagabond | https://minecraft.fandom.com/fr/wiki/Vagabond]] qui ont l'apparence et le comportement d'un [[squellette | https://minecraft.fandom.com/fr/wiki/Squelette]], ils ont la particularité de tiré des flèches de lenteur. On retrouve enfin le [[Zombie momifié | https://minecraft.fandom.com/fr/wiki/Zombie_momifié]] qui a l'apparence et le comportement d'un zombie, sauf que celui-ci n'apparait que dans le biome désert, ne brûle pas à la lumière du jour et donne un effet de faim au joueur.
 
