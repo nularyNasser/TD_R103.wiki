@@ -6,7 +6,7 @@ Le jeu Minecraft a été créé le 10 mai 2009 par [[Markus Persson | https://fr
 
 Il est inspiré de jeux, comme [[Infiniminer | https://fr.wikipedia.org/wiki/Infiniminer]] (pour le système de cubes, création et récupération de ressources), [[Dwarf Fortress | https://fr.wikipedia.org/wiki/Dwarf_Fortress]] (pour l'aspect de très grande liberté et la génération procédural du monde), ou encore le jeu [[Dungeon Keeper | https://fr.wikipedia.org/wiki/Dungeon_Keeper_(jeu_vid%C3%A9o,_1997)]].
 
-Au début le jeu se nommer Cave Game, puis est renommé Minecraft: ''Order of the Stone'' après un échange sur le "réseaux social" [[IRC | https://fr.wikipedia.org/wiki/Internet_Relay_Chat]] entre Notch et les joueurs. Le nom est finalement réduit à [[Minecraft | https://tlauncher.org/en/]] pour plus de simplicité.
+Au début le jeu se nommait Cave Game, puis est renommé Minecraft : ''Order of the Stone'' après un échange sur le "réseaux social" [[IRC | https://fr.wikipedia.org/wiki/Internet_Relay_Chat]] entre Notch et les joueurs. Le nom est finalement réduit à [[Minecraft | https://tlauncher.org/en/]] pour plus de simplicité.
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Notch.jpg/440px-Notch.jpg">
 
@@ -14,7 +14,7 @@ Le 17 mai 2009, le jeu est disponible gratuitement pour être testé. Les préco
 
 Minecraft gagne rapidement en popularité, il dépasse les 2 millions d'exemplaires vendus.
 
-Le 7 avril 2011, Notch annonce une date officielle du jeu prévue pour le 18 novembre 2011, le jour de la [[Minecone | https://en.wikipedia.org/wiki/Minecon]], à Las Vegas, ce qui mettra fin à la version beta. Dès la sortie de la version '''"stable"''', le jeu continue d'être mis à jour, chaque mise à jour apportant des nouveautés et correction de bugs.
+Le 7 avril 2011, Notch annonce une date officielle du jeu prévue pour le 18 novembre 2011, le jour de la [[Minecon | https://en.wikipedia.org/wiki/Minecon]], à Las Vegas, ce qui mettra fin à la version bêta. Dès la sortie de la version '''"stable"''', le jeu continue d'être mis à jour, chaque mise à jour apportant des nouveautés et corrections de bugs.
 
 ==Rachat de Mojang par Microsoft==
 
