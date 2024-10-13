@@ -80,7 +80,7 @@ Il n'y a pas eu plus d'ajout intéressant...
 
 ==Version 1.16 (Mise à jour du Nether)==
 
-La mise à jour 1.16 ajoute de nouveaux biomes, blocs et créatures dans le Nether.
+La mise à jour 1.16 ajoute de nouveaux biomes et blocs dans le Nether.
 
 Quatres nouveaux biom ont été ajouté dans le Nether, on retrouve le biome:
 * '''Delta de basalte.'''
@@ -146,7 +146,7 @@ La mise à jour 1.17 et 1.18 semble ne pas avoir énormément d'importance. Mais
 
 ==Version 1.19 (La mise à jour sauvage)==
 
-C'est dans cette mise à jour qu'on fait la rencontre du '''Wardene''' un monstre quasiment invincible que se trouve tout au fond des cavernes. Il apparait si le joueur fait assez de bruit qui sont détectés grâce aux [[hurleur sculk | https://minecraft.fandom.com/fr/wiki/Hurleur_sculk]]. Si le joueur les actives trois fois, le Wardene apparait.
+C'est dans cette mise à jour qu'on fait la rencontre du '''Wardene''' un monstre quasiment invincible qui se trouve tout au fond des cavernes. Il apparait si le joueur fait assez de bruit qui sont détectés grâce aux [[hurleur sculk | https://minecraft.fandom.com/fr/wiki/Hurleur_sculk]]. Si le joueur les actives trois fois, le Wardene apparait.
 
 <img src="https://www.minecraft-france.fr/wp-content/uploads/2022/05/abime.png">
 
