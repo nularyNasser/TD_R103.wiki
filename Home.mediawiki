@@ -16,8 +16,3 @@ Il s'agit d'un univers généré de façon procédurale, qui intègre un systèm
 
 ==TD5 GitHub==
 * [[Github Branche]]
-
-==Sources==
-
-* [[fr.minecraft.wiki | https://fr.minecraft.wiki/w/Minecraft]]
-* [[Minecraft - Wikipédia | https://fr.wikipedia.org/wiki/Minecraft#D%C3%A9veloppement]]
