@@ -1,0 +1,186 @@
+=Mise à jour depuis la version 1.8=
+
+==Version 1.8 (La généreuse mise à jour)==
+La 1.8 a été très gourmande en termes de nouveauté, comme l'ajout de nouveau bloc, gameplay, créature, etc. Nous retiendrons que c'est dans cette mise à jour que les temples sous-marins ont été ajoutés, suivi, des éponges et du grand gardien (qui se trouve dans les [[temples sous marin | https://minecraft.fandom.com/fr/wiki/Monument_sous-marin]]).
+
+D'autre créature comme les [[endermite | https://minecraft.fandom.com/fr/wiki/Endermite]] qui sont de petite créature rem pente violette ont été ajoutés, elles apparaissent lors des téléportations des endermans.
+
+==Version 1.9 (Mise à jour des combats)==
+
+La mise à jour 1.9 est une mise à jour majeure de Minecraft sortie le 29 février 2016.
+
+Elle a ramené une restructuration de [[l'End | https://minecraft.fandom.com/fr/wiki/L'End]] et de la révisioin de combat avec la possibilité d'utiliser sa seconde main, l'arrivée de nouveaux objets tel que le bouclier et de nouvelles potions.
+
+Concernant la génération du monde plusieurs structures ont été ajoutées, comme les igloos, les [[arbres de chorus | https://minecraft.fandom.com/fr/wiki/Plante_de_chorus]] qui se trouvent que dans l'End, les villes de l'End qui se génère sur des îles secondaires de l'Ender et les [[navires de l'End | https://minecraft.fandom.com/fr/wiki/Cité_de_l'End#Navire_de_l'End]] qui sont des structures fixes apparaissant parfois en l'air à côté d'une ville de l'End.
+
+Au niveau du '''combat''' plusieurs nouveautés ont été ajoutés.
+
+* Nouvelle mécanique de '''"force d'attaque"''' qui est représenté par une jauge lorsqu'un objet est selectionné, les dégâts dépendent du remplissage de cette jauge.
+* Nouvelle attaque '''"défensive"''' à l'épee
+** Lorsqu'un joueur est accroupi ou ne se déplace pas : les créatures hostiles alentours sont repoussées par un effet de recule.
+* Nouvelle attaque offensive à la hache
+** Frapper avec une hache un joueur utilisant un bouclier a des chances de bloquer temporairement l'utilisation de son bouclier.
+
+==Version 1.10==
+
+Dans cette mise à jour, on y trouve l'ajout de nouveau blocs, comme le "'''[[Bloc de magma | https://minecraft.fandom.com/fr/wiki/Bloc_de_magma]]'''" qui se trouve dans [[le Nether | https://minecraft.fandom.com/fr/wiki/Le_Nether]] ou bien en le fabricant via l'inventaire ou [[l'établi | https://minecraft.fandom.com/fr/wiki/Établi]] grâce à de la [[crème de magma | https://minecraft.fandom.com/fr/wiki/Crème_de_magma]] qui peut se récolter en tuant des [[cubes de magma | https://minecraft.fandom.com/fr/wiki/Cube_de_magma]].
+
+Les [[ours blanc | https://minecraft.fandom.com/fr/wiki/Ours_blanc]] fond aussi leur apparition dans les [[biomes | https://minecraft.fandom.com/fr/wiki/Biome]] enneigés. Les [[vagabond | https://minecraft.fandom.com/fr/wiki/Vagabond]] qui ont l'apparence et le comportement d'un [[squellette | https://minecraft.fandom.com/fr/wiki/Squelette]], ils ont la particularité de tiré des flèches de lenteur. On retrouve enfin le [[Zombie momifié | https://minecraft.fandom.com/fr/wiki/Zombie_momifié]] qui a l'apparence et le comportement d'un zombie, sauf que celui-ci n'apparait que dans le biome désert, ne brûle pas à la lumière du jour et donne un effet de faim au joueur.
+
+==Version 1.11 (Mise à jour de l'exploration)==
+
+Cette mise à jour est beaucoup dirigée vers le côté exploration. On retrouve le manoir qui est une structure à trois étages possédant énormément de pièces.
+
+L'ajout du totem d'immortalité va beaucoup inciter au joueur de s'en procuré s'il veut explorer le monde de manière sécurisé, il s'obtient après la mort d'un évocateur. Cet item disparaît dès que le joueur meurt.
+
+L'ajout de la carte d'exploration permet au joueur de trouver des lieus tel que les temples sous-marins et les manoirs dans lequel se trouvent les évocateurs qui possèdent les totems d'immortalité.
+
+Plusieurs créatures ont été ajoutées.
+* Le lama qui peut être chevauché comme un cheval
+* Les Illageois qui est une catégorie de créature hostile qui réunit deux différentes créatures.
+** Les évocateurs et les vindicateurs (ils apparaissent dans les manoirs).
+* Les Vexs
+* Les évocateurs
+* Les vindicateurs
+* Les villageois cartographe
+
+==Version 1.12 (Mise à jour du monde de la couleur)==
+
+Cette mise à jour est plus axée côté visuel et fonctionnalité du jeu, comme l'ajout de nouveaux bruits de cavernes, l'ajout d'un carte de progressions, l'ajout de nouveau bloc de décoration.
+
+Deux nouvelles créatures ont été ajoutées
+* [[L'illusionniste | https://minecraft.fandom.com/fr/wiki/Illusionniste]] qui aveugle le joueur pendant 20 secondes.
+* [[Le perroquet | https://minecraft.fandom.com/fr/wiki/Perroquet]] qui peut être apprivoisé et se poser sur l'épaule du joueur.
+
+==Version 1.13 (Mise à jour aquatique)==
+
+Dans cette mise à jour, on a beaucoup de nouveauté en rapport avec l'océan !
+* Des [[épaves de navire | https://fr.minecraft.wiki/w/%C3%89pave_de_navire]].
+** Ils peuvent être trouvés dans l'océan et sur la plage.
+* Des [[ruines sous-marines | https://fr.minecraft.wiki/w/Ruines_sous-marines]].
+* Des [[trésor enfouis | https://fr.minecraft.wiki/w/Tr%C3%A9sor_enfoui]] qui sont des coffres enfouis qui peuvent être trouvés grâce à des cartes au trésor qu'on trouve dans les ruines sous-marines.
+* Les [[oeufs de tortue | https://fr.minecraft.wiki/w/%C5%92uf_de_tortue]] qui peuvent nous permettre plus tard de faire un casque pour respirer dans l'eau.
+
+On retrouve aussi des créatures, comme les [[tortues | https://fr.minecraft.wiki/w/Tortue]] qui peuvent être apprivoisés et pondre des œufs et les [[zombie noyé | https://fr.minecraft.wiki/w/Noy%C3%A9]] qui apparaissent naturellement ou simplement quand des zombies se noient dans l'eau...
+
+Il ne faut pas non plus oublier que cette mise à jour a été célèbre à cause de l'une des armes les plus forts du jeu, [[Le Tridan | https://fr.minecraft.wiki/w/Trident]]. On a 2,1% de chance de l'obtenir dans des butins de coffre (coffre au trésor, coffre enfouis) et on a 8,5% de chance qu'un zombie noyé le lâche après que le joueur ou un chien l'est tué.
+
+==Version 1.14 (Village et Pillage)==
+
+Les villages ont été grandement aménagés, avec l'ajout de [[cloches | https://minecraft.fandom.com/fr/wiki/Cloche]], de [[composteurs | https://fr.minecraft.wiki/w/Composteur]] dans les champs des villages, les [[feux de camp | https://fr.minecraft.wiki/w/Feu_de_camp]], les [[fumoirs | https://minecraft.fandom.com/fr/wiki/Fumoir]], les [[haut fourneaux | https://fr.minecraft.wiki/w/Haut_fourneau]], des [[tonneaux | https://fr.minecraft.wiki/w/Tonneau]], etc.
+
+Beaucoup de créatures ont été ajoutées. On ne retiendra que
+* Les [[marchand ambulant | https://fr.minecraft.wiki/w/Marchand_ambulant]], qui apparait souvent avec deux lamas décorés et avec lequel on peut marchander.
+* Les [[pillard | https://fr.minecraft.wiki/w/Pillard]], qui font partie des [[illageois | https://fr.minecraft.wiki/w/Illageois]]
+* Les [[ravageur | https://fr.minecraft.wiki/w/Ravageur]] qui apparaissent lors des invasions des villages, car oui des invasions peuvent avoir lieu dans les villages désormais.
+
+==Version 1.15 (Abeilles bourdonnantes)==
+
+La mise à jour 1.15 est destiné au abeille. On peut retrouver dans le monde, des [[abeilles | https://minecraft.fandom.com/fr/wiki/Abeille]], des [[nids d'abeilles | https://minecraft.fandom.com/fr/wiki/Ruche]], du [[miel | https://minecraft.fandom.com/fr/wiki/Bloc_de_miel]], et des [[ruches | https://minecraft.fandom.com/fr/wiki/Ruche]] qui peuvent être construisent grâce à l'établi.
+
+Il n'y a pas eu plus d'ajout intéressant...
+
+==Version 1.16 (Mise à jour du Nether)==
+
+La mise à jour 1.16 ajoute de nouveaux biomes, blocs et créatures au Nether.
+
+Quatres nouveaux biom ont été ajouté dans le Nether, on retrouve le biome:
+* '''Delta de basalte.'''
+* '''Forêt carmin.'''
+* '''Forêt biscornue.'''
+* '''Vallés des âmes.'''
+
+{| class="wikitable" style="margin:auto"
+|-
+! Deltas de basalte !! Forêt carmin !! Forêt biscornue !! Vallés des âmes
+|-
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/4/42/BasaltDeltas.png/revision/latest?cb=20200709105811"> || <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/0/01/Crimson_Forest.png/revision/latest?cb=20210505015156"> || <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/7b/Warped_Forest.png/revision/latest?cb=20200914173009"> || <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/3/32/NetherCaveUpdate.png/revision/latest?cb=20200205214017">
+|}
+
+On retrouve aussi l'équivalent du lit mais dans le Nether, et ce bloc est '''[[l'ancre de réapparition | https://minecraft.fandom.com/fr/wiki/Ancre_de_r%C3%A9apparition]]'''.
+
+Ce bloc permet de réapparaître dans le Nether, il faut savoir que poser un lit dans cette dimension fait exploser le lit donc peut tuer le joueur. Donc impossible de réapparaître dans le Nether avec le méthode classique.
+
+Un nouveau minerai à été ajouté, La Netherit qui est minerai se trouvant que dans le nether et qui est plus rare et plus résistant que le diamant. Il permet d'améliorer les équipement en diamant (les armures et les armes).
+
+{| class="wikitable" style="margin:left"
+|-
+! Armure en Netherit !! Armure en diamant
+|-
+| <img src="https://static.wikia.nocookie.net/minecraft_fr_gamepedia/images/0/08/Porte-armure_BE_%28Armure_en_netherite%29.png/revision/latest/scale-to-width-down/150?cb=20201012181955">
+| <img src="https://fr.minecraft.wiki/images/Porte-armure_BE_%28Armure_en_diamant%29.png?7407f">
+|}
+
+==Version 1.17 (Cavernes et falaise partie 1)==
+
+Cette mise à jour accueil beaucoup de nouveauté au niveau décoratif, exploration, créatures et bien plus.
+
+Plusieurs blocs ont été ajoutés, qu'ils soient '''utiles ou purement décoratifs'''.
+{| class="wikitable" style="margin:left"
+|-
+! Amas d'améthyste !! Bougie !! Bloc de cuivre !! Paratonnerre !! Capteur sculk
+|-
+|<img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/c/cb/Amethyst_Cluster_%28U%29_JE1.png/revision/latest/scale-to-width-down/150?cb=20220105065701">
+|<img src="https://static.wikia.nocookie.net/minecraft/images/c/c5/Candles.gif/revision/latest/scale-to-width/360?cb=20201110221417">
+|<img src="https://minecraft.wiki/images/Copper_Block_JE1_BE1.png?b75fe">
+|<img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/d/da/Lightning_Rod_%28U%29_JE2_BE1.png/revision/latest?cb=20201114093434">
+|<img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/6/6c/Sculk_Sensor_JE1.gif/revision/latest?cb=20230324043632">
+|}
+
+'''On retrouve aussi trois nouvelles créatures'''
+
+{| class="wikitalbe" style="margin:left"
+|-
+! Axolotl !! Poulpe luisant !! Chèvre
+|-
+| <img src="https://i.pinimg.com/originals/b8/71/0c/b8710cd428436ec337f1c50f9094bc4a.gif">
+| <img src="https://minecraft.wiki/images/thumb/Glow_Squid_JE1.gif/250px-Glow_Squid_JE1.gif?dcad8">
+| <img src="https://minecraft.wiki/images/thumb/Goat_JE1_BE1.png/240px-Goat_JE1_BE1.png?17d44&format=original">
+|}
+
+==Version 1.18 (Cavernes et falaise partie 2)==
+
+Cette mise à jour ajoute '''un très grand changement''' dans le jeu, '''Microsoft''' à décidé de changer tout le système de génération du monde. On peut maintenant trouver de très petit carverne comme de grandes galéries qui semblent ne jamais finir.
+
+<img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/1/10/Dripstone_Caves_Light.png/revision/latest?cb=20220420114253">
+
+La mise à jour 1.17 et 1.18 semble ne pas avoir énormément d'importance. Mais ces énormes galeries et le bloc sculk sont là pour un ajout majeur dans Minecraft.
+
+==Version 1.19 (La mise à jour sauvage)==
+
+C'est dans cette mise à jour qu'on fait la rencontre du '''Wardene''' un monstre quasiment invincible que se trouve tout au fond des cavernes. Il apparait si le joueur fait assez de bruit qui sont détectés grâce aux [[hurleur sculk | https://minecraft.fandom.com/fr/wiki/Hurleur_sculk]]. Si le joueur les actives trois fois, le Wardene apparait.
+
+Les grenouilles fond aussi leur apparitions.
+
+{| class="wikitable" style="margin:left"
+|-
+! Hurleur sculk !! Warden !! Grenouille
+|-
+|<img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/9e/Sculk_Shrieker_JE1_BE2.gif/revision/latest?cb=20230320025651">
+|<img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/5/57/Warden_Sonic_Boom_Attack_22w18a.gif/revision/latest?cb=20220701150522">
+|<img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/c/ce/Temperate_Frog_JE1_BE1.gif/revision/latest?cb=20240729215004">
+|}
+
+==Version 1.20 (Sentier et récits)==
+
+La 1.20 et plus centré dans l'univers archéologue, on retrouve le [[pinceau | https://minecraft.fandom.com/fr/wiki/Pinceau]] pour fouiller dans le sable suspect, on peut trouver des [[ruines de sentier | https://minecraft.fandom.com/fr/wiki/Ruines_de_sentier]] dans lequel des objet rares comme du diamand, des modèle de forge peuvent s'y trouver.
+
+{| class="wikitable" style="margin:left"
+|-
+! Pinceau !! Sable suspect !! ruines de sentier !! modèle de forge
+|-
+| <img src="https://minecraft.wiki/images/Brush_JE1_BE1.png?fd417">
+| <img src="https://minecraft.wiki/images/Suspicious_Sand_%28dusted_0%29_JE1_BE1.png?651c6">
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/73/Trail_Ruins_NW.png/revision/latest?cb=20230328114247">
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/c/c2/Netherite_Upgrade_Smithing_Template_JE1_BE1.png/revision/latest?cb=20230321045108">
+|}
+
+Des créatures comme le '''dromadaire''' et le '''[[renifleur | https://minecraft.fandom.com/fr/wiki/Renifleur]]''' ont été ajoutés pour faciliter les recherches d'objets rares.
+
+{| class="wikitable" style="margin:left"
+|-
+! Dromadaire !! Renifleur
+|-
+| <img src="https://fr-minecraft.net/img/creatures/anim/camel.gif">
+| <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/e/ec/Sniffer_sniffsniff.gif/revision/latest?cb=20240729213335">
+|}
