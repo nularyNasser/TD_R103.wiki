@@ -1,3 +1,4 @@
 # [[Histoire du jeu]]
 # [[But du jeu]]
 # [[Nouveauté depuis la 1.8]]
+# [[Multijoueur]]
