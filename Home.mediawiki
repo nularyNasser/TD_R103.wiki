@@ -11,7 +11,7 @@ Il s'agit d'un univers généré de façon procédurale, qui intègre un systèm
 =SOMMAIRE=
 # [[Histoire du jeu]]
 # [[But du jeu]]
-# [[Nouveautés depuis la 1.8]]
+# [[Nouveauté depuis la 1.8]]
 # [[Multijoueur]]
 
 ==TD5 GitHub==
