@@ -1,1 +1,13 @@
-hello
+= Le mode Multijoueur =
+
+<img src="https://imgcdn.stablediffusionweb.com/2024/9/25/f76ae190-0bbc-4a55-bcf9-13dc85d32f14.jpg">
+
+
+Sur [[Minecraft | https://www.minecraft.net/fr-fr]] il est possible, comme nous l'avons vu, de jouer en '''solo''' dans son propre '''monde''', mais un mode '''multijoueur''' est également disponible. Plusieurs joueurs peuvent se regrouper sur un même '''serveur''' afin de faire une survie ensemble ou en hardocre, mais encore une session en mode Créatif pour construire des structures ensemble. Grâce à la créativité de la '''communauté''' Minecraft, les joueurs peuvent coder leurs '''propres serveurs''' en les '''personnalisant''' à la limite de leur imagination. Ils créent notamment des '''minis jeux''', parmi les plus populaires nous retrouvons : 
+
+* Le '''Bedwars'''. Plusieurs joueurs apparaissent sur une '''île volante''', leur but : protéger leur lit et être le '''dernier''' en vie. Le lit permet au joueur de '''réapapparaître''' s'il meurt, alors vous l'aurez compris, la stratégie est de '''détruire''' le lit des adversaires. Ce jeu peut être joué en solo en en équipe.
+* Le '''SkyBlock'''. Le joueur possède une '''île volante''' sur ce jeu également, mais l'objectif est différent : faire évoluer son île le plus possible pour arriver en haut du '''classement''' du serveur. Il peut mettre en place des fermes de '''ressources automatiques''', faire des '''échanges''' ou des '''achats''' via la marché disponile avec d'autres joueurs ou avec des PNJ.
+
+* L''''UHC'''. Des joueurs apparaissent sur une carte semblable à celle de l''''Overworld''', leur but : '''se stuff''' ''(s'équiper)'' le mieux possible en trouvant des ressources et fabriquant des armes et outils pour '''combattre''' les autres joueurs. Il y'a un '''temps limité''' pour la collecte des ressources, ce temps écoulé, les joueurs doivent '''traquer''' les autres ''(où se cacher pour les plus peureux)'' afin de demeurer le seul joueur en vie à la fin de la partie.
+
+Enormément de serveurs ont vu le jour à travers le monde, comme [[Funcraft | https://www.funcraft.net/]], un des plus grands serveurs Français qui a malheureusement fermé ses portes, ou [[Minemen | https://minemen.club/]], un serveur PvP qui permet aux joueurs de faire des combats en un contre un. Mais le plus grand serveur Minecraft de tous les temps reste et restera [[Hypixel | https://hypixel.net/]], un serveur Américain de mini jeux qui a depassé la barre des '''100 000 connectés simultanément'''.
