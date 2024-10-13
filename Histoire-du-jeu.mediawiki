@@ -1,0 +1,23 @@
+=Histoire du jeu=
+
+==Développement==
+
+Le jeu Minecraft a été créé le 10 mai 2009 par [[Markus Persson | https://fr.wikipedia.org/wiki/Markus_Persson]], ou par son pseudo Notch.
+
+Il est inspiré de jeux, comme [[Infiniminer | https://fr.wikipedia.org/wiki/Infiniminer]] (pour le système de cubes, création et récupération de ressources), [[Dwarf Fortress | https://fr.wikipedia.org/wiki/Dwarf_Fortress]] (pour l'aspect de très grande liberté et la génération procédural du monde), ou encore le jeu [[Dungeon Keeper | https://fr.wikipedia.org/wiki/Dungeon_Keeper_(jeu_vid%C3%A9o,_1997)]].
+
+Au début le jeu se nommer Cave Game, puis est renommé Minecraft: ''Order of the Stone'' après un échange sur le "réseaux social" [[IRC | https://fr.wikipedia.org/wiki/Internet_Relay_Chat]] entre Notch et les joueurs. Le nom est finalement réduit à [[Minecraft | https://tlauncher.org/en/]] pour plus de simplicité.
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Notch.jpg/440px-Notch.jpg">
+
+Le 17 mai 2009, le jeu est disponible gratuitement pour être testé. Les précommandes pour le jeu ont commencé le 19 juin 2009 au prix de 9,99 € pour la version Alpha. Puis le prix passe à 14,99 € pour la version Beta.
+
+Minecraft gagne rapidement en popularité, il dépasse les 2 millions d'exemplaires vendus.
+
+Le 7 avril 2011, Notch annonce une date officielle du jeu prévue pour le 18 novembre 2011, le jour de la [[Minecone | https://en.wikipedia.org/wiki/Minecon]], à Las Vegas, ce qui mettra fin à la version beta. Dès la sortie de la version '''"stable"''', le jeu continue d'être mis à jour, chaque mise à jour apportant des nouveautés et correction de bugs.
+
+==Rachat de Mojang par Microsoft==
+
+Le 15 septembre 2014, le studio de développement [[Mojang | https://fr.wikipedia.org/wiki/Mojang_Studios]], qui s'occupe du développement de Minecraft est racheté par Microsoft pour environ 2 milliards d'euros. Notch déclare qu'il quitte le développement de Minecraft pour préserver sa santé mental.
+
+Il informe qu'il ne veut ni rejoindre Microsoft, ni rester chef de l'entreprise Mojang et ajoute que Minecraft restera disponible sur toutes les plateformes.
