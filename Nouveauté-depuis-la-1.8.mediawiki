@@ -25,28 +25,26 @@ Au niveau du '''combat''' plusieurs nouveautés ont été ajoutés.
 
 Dans cette mise à jour, on y trouve l'ajout de nouveaux blocs, comme le "'''[[Bloc de magma | https://minecraft.fandom.com/fr/wiki/Bloc_de_magma]]'''" qui se trouve dans [[le Nether | https://minecraft.fandom.com/fr/wiki/Le_Nether]] ou bien en le fabricant via l'inventaire ou [[l'établi | https://minecraft.fandom.com/fr/wiki/Établi]] grâce à de la [[crème de magma | https://minecraft.fandom.com/fr/wiki/Crème_de_magma]] qui peut se récolter en tuant des [[cubes de magma | https://minecraft.fandom.com/fr/wiki/Cube_de_magma]].
 
-Les [[ours blanc | https://minecraft.fandom.com/fr/wiki/Ours_blanc]] fond aussi leur apparition dans les [[biomes | https://minecraft.fandom.com/fr/wiki/Biome]] enneigés. Les [[vagabond | https://minecraft.fandom.com/fr/wiki/Vagabond]] qui ont l'apparence et le comportement d'un [[squellette | https://minecraft.fandom.com/fr/wiki/Squelette]], ils ont la particularité de tiré des flèches de lenteur. On retrouve enfin le [[Zombie momifié | https://minecraft.fandom.com/fr/wiki/Zombie_momifié]] qui a l'apparence et le comportement d'un zombie, sauf que celui-ci n'apparait que dans le biome désert, ne brûle pas à la lumière du jour et donne un effet de faim au joueur.
+Les [[ours blanc | https://minecraft.fandom.com/fr/wiki/Ours_blanc]] fond aussi leur apparition dans les [[biomes | https://minecraft.fandom.com/fr/wiki/Biome]] enneigés. Les [[vagabond | https://minecraft.fandom.com/fr/wiki/Vagabond]] qui ont l'apparence et le comportement d'un [[squellette | https://minecraft.fandom.com/fr/wiki/Squelette]], ont la particularité de tirer des flèches de lenteur. On retrouve enfin le [[Zombie momifié | https://minecraft.fandom.com/fr/wiki/Zombie_momifié]] qui a l'apparence et le comportement d'un zombie, sauf que celui-ci n'apparait que dans les biomes désert, ne brûle pas à la lumière du jour et donne un effet de faim au joueur.
 
 ==Version 1.11 (Mise à jour de l'exploration)==
 
 Cette mise à jour est beaucoup dirigée vers le côté exploration. On retrouve le manoir qui est une structure à trois étages possédant énormément de pièces.
 
-L'ajout du totem d'immortalité va beaucoup inciter au joueur de s'en procuré s'il veut explorer le monde de manière sécurisé, il s'obtient après la mort d'un évocateur. Cet item disparaît dès que le joueur meurt.
+L'ajout du totem d'immortalité va beaucoup inciter au joueur de s'en procuré s'il veut explorer le monde de manière sécurisé. Il s'obtient après la mort d'un évocateur. Cet item disparaît dès que le joueur meurt.
 
-L'ajout de la carte d'exploration permet au joueur de trouver des lieus tel que les temples sous-marins et les manoirs dans lequel se trouvent les évocateurs qui possèdent les totems d'immortalité.
+L'ajout de la carte d'exploration permet au joueur de trouver des lieux tel que les temples sous-marins et les manoirs dans lequel se trouvent les évocateurs qui possèdent les totems d'immortalité.
 
 Plusieurs créatures ont été ajoutées.
 * Le lama qui peut être chevauché comme un cheval
 * Les Illageois qui est une catégorie de créature hostile qui réunit deux différentes créatures.
 ** Les évocateurs et les vindicateurs (ils apparaissent dans les manoirs).
 * Les Vexs
-* Les évocateurs
-* Les vindicateurs
 * Les villageois cartographe
 
 ==Version 1.12 (Mise à jour du monde de la couleur)==
 
-Cette mise à jour est plus axée côté visuel et fonctionnalité du jeu, comme l'ajout de nouveaux bruits de cavernes, l'ajout d'un carte de progressions, l'ajout de nouveau bloc de décoration.
+Cette mise à jour est plus axée côté visuel et fonctionnalité du jeu, comme l'ajout de nouveaux bruits de cavernes, l'ajout d'une carte de progressions, l'ajout de nouveaux blocs de décoration.
 
 Deux nouvelles créatures ont été ajoutées
 * [[L'illusionniste | https://minecraft.fandom.com/fr/wiki/Illusionniste]] qui aveugle le joueur pendant 20 secondes.
@@ -58,7 +56,7 @@ Dans cette mise à jour, on a beaucoup de nouveauté en rapport avec l'océan 
 * Des [[épaves de navire | https://fr.minecraft.wiki/w/%C3%89pave_de_navire]].
 ** Ils peuvent être trouvés dans l'océan et sur la plage.
 * Des [[ruines sous-marines | https://fr.minecraft.wiki/w/Ruines_sous-marines]].
-* Des [[trésor enfouis | https://fr.minecraft.wiki/w/Tr%C3%A9sor_enfoui]] qui sont des coffres enfouis qui peuvent être trouvés grâce à des cartes au trésor qu'on trouve dans les ruines sous-marines.
+* Des [[trésors enfouis | https://fr.minecraft.wiki/w/Tr%C3%A9sor_enfoui]] qui sont des coffres enfouis qui peuvent être trouvés grâce à des cartes au trésor qu'on trouve dans les ruines sous-marines.
 * Les [[oeufs de tortue | https://fr.minecraft.wiki/w/%C5%92uf_de_tortue]] qui peuvent nous permettre plus tard de faire un casque pour respirer dans l'eau.
 
 On retrouve aussi des créatures, comme les [[tortues | https://fr.minecraft.wiki/w/Tortue]] qui peuvent être apprivoisés et pondre des œufs et les [[zombie noyé | https://fr.minecraft.wiki/w/Noy%C3%A9]] qui apparaissent naturellement ou simplement quand des zombies se noient dans l'eau...
@@ -71,18 +69,18 @@ Les villages ont été grandement aménagés, avec l'ajout de [[cloches | https:
 
 Beaucoup de créatures ont été ajoutées. On ne retiendra que
 * Les [[marchand ambulant | https://fr.minecraft.wiki/w/Marchand_ambulant]], qui apparait souvent avec deux lamas décorés et avec lequel on peut marchander.
-* Les [[pillard | https://fr.minecraft.wiki/w/Pillard]], qui font partie des [[illageois | https://fr.minecraft.wiki/w/Illageois]]
-* Les [[ravageur | https://fr.minecraft.wiki/w/Ravageur]] qui apparaissent lors des invasions des villages, car oui des invasions peuvent avoir lieu dans les villages désormais.
+* Les [[pillards | https://fr.minecraft.wiki/w/Pillard]], qui font partie des [[illageois | https://fr.minecraft.wiki/w/Illageois]]
+* Les [[ravageurs | https://fr.minecraft.wiki/w/Ravageur]] qui apparaissent lors des invasions des villages, car oui des invasions peuvent avoir lieu dans les villages désormais.
 
 ==Version 1.15 (Abeilles bourdonnantes)==
 
-La mise à jour 1.15 est destiné au abeille. On peut retrouver dans le monde, des [[abeilles | https://minecraft.fandom.com/fr/wiki/Abeille]], des [[nids d'abeilles | https://minecraft.fandom.com/fr/wiki/Ruche]], du [[miel | https://minecraft.fandom.com/fr/wiki/Bloc_de_miel]], et des [[ruches | https://minecraft.fandom.com/fr/wiki/Ruche]] qui peuvent être construisent grâce à l'établi.
+La mise à jour 1.15 est destiné au abeilles. On peut retrouver dans le monde, des [[abeilles | https://minecraft.fandom.com/fr/wiki/Abeille]], des [[nids d'abeilles | https://minecraft.fandom.com/fr/wiki/Ruche]], du [[miel | https://minecraft.fandom.com/fr/wiki/Bloc_de_miel]], et des [[ruches | https://minecraft.fandom.com/fr/wiki/Ruche]] qui peuvent être construisent grâce à l'établi.
 
 Il n'y a pas eu plus d'ajout intéressant...
 
 ==Version 1.16 (Mise à jour du Nether)==
 
-La mise à jour 1.16 ajoute de nouveaux biomes, blocs et créatures au Nether.
+La mise à jour 1.16 ajoute de nouveaux biomes, blocs et créatures dans le Nether.
 
 Quatres nouveaux biom ont été ajouté dans le Nether, on retrouve le biome:
 * '''Delta de basalte.'''
@@ -99,21 +97,21 @@ Quatres nouveaux biom ont été ajouté dans le Nether, on retrouve le biome:
 
 On retrouve aussi l'équivalent du lit mais dans le Nether, et ce bloc est '''[[l'ancre de réapparition | https://minecraft.fandom.com/fr/wiki/Ancre_de_r%C3%A9apparition]]'''.
 
-Ce bloc permet de réapparaître dans le Nether, il faut savoir que poser un lit dans cette dimension fait exploser le lit donc peut tuer le joueur. Donc impossible de réapparaître dans le Nether avec le méthode classique.
+Ce bloc permet de réapparaître dans le Nether, il faut savoir que poser un lit dans cette dimension fait exploser le lit donc peut tuer le joueur. Donc impossible de réapparaître dans le Nether avec la méthode classique.
 
-Un nouveau minerai à été ajouté, La Netherit qui est minerai se trouvant que dans le nether et qui est plus rare et plus résistant que le diamant. Il permet d'améliorer les équipement en diamant (les armures et les armes).
+Un nouveau minerai à été ajouté, La Netherit qui est un minerai se trouvant que dans le Nether et qui est plus rare et plus résistant que le diamant. Il permet d'améliorer les équipements en diamant (les armures et les armes).
 
 {| class="wikitable" style="margin:left"
 |-
-! Armure en Netherit !! Armure en diamant
+! Armure en diamant !! Armure en netherit
 |-
+| | <img src="https://fr.minecraft.wiki/images/Porte-armure_BE_%28Armure_en_diamant%29.png?7407f">
 | <img src="https://static.wikia.nocookie.net/minecraft_fr_gamepedia/images/0/08/Porte-armure_BE_%28Armure_en_netherite%29.png/revision/latest/scale-to-width-down/150?cb=20201012181955">
-| <img src="https://fr.minecraft.wiki/images/Porte-armure_BE_%28Armure_en_diamant%29.png?7407f">
 |}
 
 ==Version 1.17 (Cavernes et falaise partie 1)==
 
-Cette mise à jour accueil beaucoup de nouveauté au niveau décoratif, exploration, créatures et bien plus.
+Cette mise à jour accueil beaucoup de nouveauté au niveau décoration, exploration, créatures et bien plus.
 
 Plusieurs blocs ont été ajoutés, qu'ils soient '''utiles ou purement décoratifs'''.
 {| class="wikitable" style="margin:left"
@@ -150,7 +148,9 @@ La mise à jour 1.17 et 1.18 semble ne pas avoir énormément d'importance. Mais
 
 C'est dans cette mise à jour qu'on fait la rencontre du '''Wardene''' un monstre quasiment invincible que se trouve tout au fond des cavernes. Il apparait si le joueur fait assez de bruit qui sont détectés grâce aux [[hurleur sculk | https://minecraft.fandom.com/fr/wiki/Hurleur_sculk]]. Si le joueur les actives trois fois, le Wardene apparait.
 
-Les grenouilles fond aussi leur apparitions.
+<img src="https://www.minecraft-france.fr/wp-content/uploads/2022/05/abime.png">
+
+Les grenouilles font aussi leur apparition.
 
 {| class="wikitable" style="margin:left"
 |-
@@ -163,7 +163,7 @@ Les grenouilles fond aussi leur apparitions.
 
 ==Version 1.20 (Sentier et récits)==
 
-La 1.20 et plus centré dans l'univers archéologue, on retrouve le [[pinceau | https://minecraft.fandom.com/fr/wiki/Pinceau]] pour fouiller dans le sable suspect, on peut trouver des [[ruines de sentier | https://minecraft.fandom.com/fr/wiki/Ruines_de_sentier]] dans lequel des objet rares comme du diamand, des modèle de forge peuvent s'y trouver.
+La 1.20 et plus centré dans l'univers archéologie, on retrouve le [[pinceau | https://minecraft.fandom.com/fr/wiki/Pinceau]] qui permet de fouiller dans les blocs de sable suspect, on peut trouver des [[ruines de sentier | https://minecraft.fandom.com/fr/wiki/Ruines_de_sentier]] dans lequel des objet rares comme du diamand, des modèle de forge peuvent s'y trouver. Les modèle de forges permette d'améliorer les armures qu'ils soient en fer ou en diamand.
 
 {| class="wikitable" style="margin:left"
 |-
@@ -184,3 +184,5 @@ Des créatures comme le '''dromadaire''' et le '''[[renifleur | https://minecraf
 | <img src="https://fr-minecraft.net/img/creatures/anim/camel.gif">
 | <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/e/ec/Sniffer_sniffsniff.gif/revision/latest?cb=20240729213335">
 |}
+
+''Merci d'avoir lu notre wiki !''
